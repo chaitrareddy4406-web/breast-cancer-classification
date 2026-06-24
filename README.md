@@ -46,3 +46,7 @@ These features showed the largest differences between malignant and benign tumor
 * Build deep learning models
 * Develop a web-based prediction tool
 
+## Visualization
+
+![Feature Analysis](figures/class_distribution.png)
+
