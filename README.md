@@ -48,5 +48,5 @@ These features showed the largest differences between malignant and benign tumor
 
 ## Visualization
 
-![Feature Analysis](figures/class_distribution.png)
+![Feature Analysis](class_distribution.png)
 
